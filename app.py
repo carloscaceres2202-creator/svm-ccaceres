@@ -7,7 +7,7 @@ from groq import Groq
 
 
 st.set_page_config(page_title="Riesgo actuarial", layout="centered")
-st.title("Predicción de riesgo actuarial - Carlos Cáceres - Seguros")
+st.title("Predicción de Riesgo Actuarial - Carlos Cáceres - Seguros")
 
 
 @st.cache_resource
